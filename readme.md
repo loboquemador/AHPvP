@@ -1,0 +1,1 @@
+An experimental WoW Forever addon for discovering overlooked trading opportunities, testing economic hypotheses, and challenging the established gold-making meta. The Auction House is my battleground.
